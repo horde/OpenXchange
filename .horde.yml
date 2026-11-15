@@ -12,10 +12,10 @@ authors:
     active: true
     role: lead
 version:
-  release: 2.0.0
+  release: 2.1.0-alpha
   api: 1.0.0
 state:
-  release: stable
+  release: alpha
   api: stable
 license:
   identifier: LGPL-2.1
